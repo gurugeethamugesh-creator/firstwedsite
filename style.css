@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.img {
+    width: 70px;
+    height: 50px;
+}
+
+#navar-item1 {
+    color: #323f4b;
+    font-family: 'Roboto';
+    font-weight: 500;
+}
+
+#navar-item1 {
+    color: #323f4b;
+    font-family: 'Roboto';
+    font-weight: 500;
+}
+
+#navar-item2 {
+    color: #323f4b;
+    font-family: 'Roboto';
+    font-weight: 500;
+}
+
+#navar-item3 {
+    color: #323f4b;
+    font-family: 'Roboto';
+    font-weight: 500;
+}
+
+#navar-item4 {
+    color: #323f4b;
+    font-family: 'Roboto';
+    font-weight: 500;
+}
+
+.banner-container-bg {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-banner-bg.png');
+    background-size: cover;
+    height: 100vh;
+}
+
+.head {
+    color: white;
+    font-family: 'Roboto';
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.btm {
+    color: white;
+    font-family: 'Roboto';
+    background-color: #1a2137;
+    border-width: 0;
+    width: 160px;
+    font-size: 20px;
+    height: 60px;
+    border-radius: 8px;
+}
+
+.head1 {
+    color: #1f2933;
+    font-family: 'Roboto';
+    font-weight: bold;
+    font-size: 29px;
+}
+
+.img1 {
+    width: 80px;
+    height: 70px;
+}
+
+.img2 {
+    width: 180px;
+    height: 150px;
+}
+
+.head2 {
+    color: #1f2933;
+    font-family: 'Roboto';
+    font-size: 29px;
+    font-weight: bold;
+}
+
+.para {
+    color: #323f4b;
+    font-family: 'Roboto';
+    font-size: 20px;
+}
+
+.img3 {
+    width: 100%;
+    height: 100%;
+}
+
+.head3 {
+    color: #1f2933;
+    font-family: 'Roboto';
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.para1 {
+    color: #7b8794;
+    font-family: 'Roboto';
+    font-size: 17px;
+}
+
+.btm1 {
+    color: white;
+    font-family: 'Roboto';
+    background-color: #1a2137;
+    border-width: 0;
+    width: 160px;
+    font-size: 20px;
+    height: 60px;
+    border-radius: 8px;
+}
+
+.bg-container {
+    background-color: #222b36;
+    height: 50%;
+}
+
+.btm2 {
+    color: lightgrey;
+    background-color: transparent;
+    border: 1px solid lightgrey;
+    font-family: 'Roboto';
+    font-size: 12px;
+    width: 100px;
+    height: 35px;
+    margin: 25px;
+}
+
+.head4 {
+    color: white;
+    font-family: 'Roboto';
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.img4 {
+    width: 100%;
+    height: 75%;
+}
+
+.head5 {
+    color: #1f29333;
+    font-weight: bold;
+    font-size: 30px;
+    font-family : 'Roboto';
+}
+
+.img5 {
+    width: 75%;
+}
+
+.trending-bg-container {
+    background-color: white;
+}
+
+.head6 {
+    color: #959ead;
+    font-size: 15px;
+    font-family: 'Roboto';
+    font-weight: 700;
+}
+
+.para3 {
+    color: #323f4b;
+    font-family: 'Roboto';
+}
+
+.link {
+    color: #1754a1;
+    font-family: 'Roboto';
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.btm3 {
+    color: white;
+    background-color: #1754a1;
+    width: 150px;
+    height: 50px;
+    border-width: 0;
+    border-radius: 5px;
+}
+
+.card-bg {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-products-headset-img.png');
+    background-size: cover;
+    height: 500px;
+}
+
+.card-bg1 {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-products-headset-with-controllers-img.png');
+    background-size: cover;
+    height: 500px;
+}
+
+.head7 {
+    color: white;
+    font-family: 'Roboto';
+    font-size: 38px;
+}
+
+.heading1 {
+    color: #1f2933;
+    font-family: 'Roboto';
+    font-weight: bold;
+}
+
+.para4 {
+    color: lightgrey;
+    font-family: 'Roboto';
+    font-size: 20px;
+}
+
+.btm4 {
+    color: white;
+    font-family: 'Roboto';
+    background-color: transparent;
+    font-size: 20px;
+    border: 2px solid #ffffff;
+    width: 130px;
+    height: 50px;
+}
+
+.btm5 {
+    background-color: #1754a1;
+    width: 150px;
+    height: 50px;
+    color: white;
+    border-width: 0;
+    border-radius: 5px;
+}
+
+.footer-bg {
+    background-color: #19232d;
+    height: 100%;
+}
+
+.image {
+    width: 70px;
+}
+
+.icon {
+    color: #5a7184;
+    font-size: 20px;
+}
+
+.card2 {
+    background-color: #202b36;
+    width: 50px;
+    height: 50px;
+    padding-top: 15px;
+    border-radius: 50px;
+}
+
+.parag {
+    color: #5a7184;
+    font-family: 'Roboto';
+    font-size: 20px;
+}
+
+.heading2 {
+    color: #5a7184;
+    font-family: 'Roboto';
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.text {
+    color: #5a7184;
+    font-family: 'Roboto';
+    font-size: 15px;
+}
+
+.or {
+    list-style-type: none;
+}
+
+.icon1 {
+    color: #5a7184;
+    font-size: 30px;
+    margin-right: 10px;
+}
+
+.heading3 {
+    color: #5a7184;
+    font-family: 'Roboto';
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.text1 {
+    color: #5a7184;
+    font-family: 'Roboto';
+    font-size: 18px;
+}
+
+.line {
+    background-color: #5a7184;
+}
+
+.parag1 {
+    color: #959ead;
+    font-family: 'Roboto';
+    font-size: 25px;
+}
